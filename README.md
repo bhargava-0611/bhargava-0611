@@ -91,13 +91,14 @@ Through my internships and projects, I've gained hands-on experience with **Pyth
    
 ## 📊 GitHub Stats
 
-![](https://github-readme-stats.shion.dev/api?username=bhargava-0611&theme=dark&hide_border=false&include_all_commits=false&count_private=false&hide=contribs)<br/>
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.shion.dev/api?username=bhargava-0611&theme=dark&hide_border=false&include_all_commits=false&count_private=false&hide=contribs" />
+  <img width="49%" src="https://streak-stats.demolab.com/?user=bhargava-0611&theme=dark&hide_border=false" />
+</p>
 
-![](https://streak-stats.demolab.com/?user=bhargava-0611&theme=dark&hide_border=false)<br/>
-
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=bhargava-0611&theme=dark&hide_border=false&layout=compact)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=bhargava-0611&theme=dark&hide_border=false&layout=compact" />
+</p>
 
 ---
 
