@@ -91,22 +91,13 @@ Through my internships and projects, I've gained hands-on experience with **Pyth
    
 ## 📊 GitHub Stats
 
-<div align="center">
+![](https://github-readme-stats.shion.dev/api?username=bhargava-0611&theme=dark&hide_border=false&include_all_commits=false&count_private=false&hide=contribs)<br/>
 
-  <h2>📊 GitHub Statistics</h2>
+![](https://streak-stats.demolab.com/?user=bhargava-0611&theme=dark&hide_border=false)<br/>
 
-  <img width="49%" 
-    src="https://github-readme-stats.vercel.app/api?username=bhargava-0611&show_icons=true&rank_icon=github&theme=github_dark&hide_border=true&bg_color=0D1117&include_all_commits=true" />
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=bhargava-0611&theme=dark&hide_border=false&layout=compact)
 
-  <img width="49%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhargava-0611&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0D1117" />
-
-  <br><br>
-
-  <img width="70%"
-    src="https://streak-stats.demolab.com?user=bhargava-0611&theme=github-dark-blue&hide_border=true&background=0D1117" />
-
-</div>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 ---
 
