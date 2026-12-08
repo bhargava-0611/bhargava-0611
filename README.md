@@ -92,9 +92,10 @@ Through my internships and projects, I've gained hands-on experience with **Pyth
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bhargava-0611&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhargava-0611&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
+  <img alt="Bhargava's GitHub Stats" height="165"
+    src="https://github-readme-stats.vercel.app/api?username=bhargava-0611&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img alt="Top Languages" height="165"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhargava-0611&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
