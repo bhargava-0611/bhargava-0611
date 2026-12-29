@@ -94,7 +94,7 @@ Through my internships and projects, I've gained hands-on experience with **Pyth
   <img src="Badges/hackerrank-orchestrate-december26-badge.gif"
        alt="HackerRank Orchestrate December 2026"
        width="250"/>
-
+  &nbsp;&nbsp;&nbsp;
   <img src="Badges/hackerrank-orchestrate-february27-badge.gif"
        alt="HackerRank Orchestrate February 2027"
        width="250"/>
