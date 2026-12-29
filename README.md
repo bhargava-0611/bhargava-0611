@@ -86,9 +86,17 @@ Through my internships and projects, I've gained hands-on experience with **Pyth
 
 </div>
 
-    
 ---
-   
+
+<h2 align="center">🏆 Events & Badges</h2>
+
+<p align="center">
+  <img src="hackerrank-orchestrate-december26-badge"
+       alt="HackerRank Orchestrate 2026"
+       width="300"/>
+</p>
+
+---
 ## 📊 GitHub Stats
 
 <p align="center">
