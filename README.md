@@ -99,7 +99,9 @@ Through my internships and projects, I've gained hands-on experience with **Pyth
        alt="HackerRank Orchestrate February 2027"
        width="250"/>
 </p>
+
 ---
+
 ## 📊 GitHub Stats
 
 <p align="center">
