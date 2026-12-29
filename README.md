@@ -14,8 +14,8 @@
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://bhargava-p.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
+  <img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNyAxNSIgc2hhcGUtcmVuZGVyaW5nPSJjcmlzcEVkZ2VzIj48cGF0aCBmaWxsPSIjMjIxOTM2IiBkPSJNMiAwaDV2MWgxdjFoMVYxaDFWMGg1djFoMXYxaDF2NmgtMXYxaC0xdjFoLTF2MWgtMXYxaC0xdjFoLTF2MWgtMXYxSDd2LTFINnYtMUg1di0xSDR2LTFIM3YtMUgyVjlIMVY4SDBWMmgxVjFoMVoiLz48cGF0aCBmaWxsPSIjYjIyMDQwIiBkPSJNMiAyaDV2MWgxdjFoMVYzaDFWMmg1djFoMXY0aC0xdjFoLTF2MWgtMXYxaC0xdjFoLTF2MWgtMXYxSDd2LTFINnYtMUg1di0xSDRWOUgzVjhIMlY3SDFWM2gxWiIvPjxwYXRoIGZpbGw9IiNmZjM5NDgiIGQ9Ik0yIDJoNXYxaDF2MWgxVjNoMVYyaDV2NGgtMXYxaC0xdjFoLTF2MWgtMXYxSDl2MUg2di0xSDVWOUg0VjhIM1Y3SDJaIi8%2BPHBhdGggZmlsbD0iI2ZmZjhjZCIgZD0iTTMgM2gzdjFINHYySDNaIi8%2BPC9zdmc%2BCg%3D%3D" alt="Portfolio"/>
+</a>
   <a href="mailto:bhargava0611@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
