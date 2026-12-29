@@ -91,7 +91,7 @@ Through my internships and projects, I've gained hands-on experience with **Pyth
 <h2 align="center">🏆 Events & Badges</h2>
 
 <p align="center">
-  <img src="hackerrank-orchestrate-december26-badge.gif"
+  <img src="Badges/hackerrank-orchestrate-december26-badge.gif"
        alt="HackerRank Orchestrate December 2026"
        width="250"/>
 </p>
@@ -99,7 +99,7 @@ Through my internships and projects, I've gained hands-on experience with **Pyth
 <h2 align="center">🏆 Events & Badges</h2>
 
 <p align="center">
-  <img src="hackerrank-orchestrate-february27-badge.gif"
+  <img src="Badges/hackerrank-orchestrate-february27-badge.gif"
        alt="HackerRank Orchestrate February 2027"
        width="250"/>
 </p>
